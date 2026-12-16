@@ -75,10 +75,10 @@ description: "Strangler Fig Pattern (Martin Fowler) — don't rip out legacy all
 ## Context for Korean Legacy Environments
 
 - **PHP 5.x/7.x e-commerce monoliths** — typical in 10–15 year-old large malls such as Tmon, 11st, and affiliates. Tangled MySQL FKs, triggers, and stored procedures are strangler's biggest enemy.
-- **JSP + Struts + iBATIS in finance/public sector** — built in the 2000s, vendor lock-in. Due to dependencies on network separation (망분리), digital signatures, and public certificates (공인인증), strangler is more realistic than rewrite.
+- **JSP + Struts + iBATIS in finance/public sector** — built in the 2000s, vendor lock-in. Due to dependencies on network separation, digital signatures, and public certificates, strangler is more realistic than a rewrite.
 - **SI vendor handover code** — no docs, no tests, no owner. Before starting a strangler, *code archaeology* (git blame + interviews) is needed.
 - **Public cloud migration (MOIS/KISA guidelines)** — cloud-native transition is becoming mandated. A staged approach with strangler + `twelve-factor`.
-- **Financial sector "next-generation projects" (차세대 프로젝트)** — 2–3 year large-scale rebuild is conventional — still Big Bang-oriented. Recent startup models like Kakao Bank and Toss Bank have influenced incremental approaches.
+- **Financial sector "next-generation projects"** — a 2–3-year large-scale rebuild is conventional and still Big Bang-oriented. Recent startup models like Kakao Bank and Toss Bank have influenced incremental approaches.
 - **Executive announcements of "3-year microservice transition"** — politically, no-Big-Bang is accepted, but *whether the destination must be microservices* is a separate discussion. A hybrid of modular monolith + selective microservices is the realistic proposal.
 
 
