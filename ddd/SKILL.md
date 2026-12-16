@@ -44,7 +44,7 @@ description: "Domain-Driven Design (Eric Evans) — tackles complex business dom
 - **"DDD" = just a collection of Tactical patterns** — adopting only Tactical without Strategic leads to failure
 - **Core illusion** — everyone thinks their domain is Core
 - **Bounded Context abuse** — splitting a simple domain into 10 contexts
-- **Absence of Ubiquitous Language** — mixing "고객", "사용자", "회원", "이용자" (customer, user, member, patron)
+- **Absence of Ubiquitous Language** — mixing customer, user, member, and patron
 
 
 ## Limitations
@@ -57,7 +57,7 @@ description: "Domain-Driven Design (Eric Evans) — tackles complex business dom
 
 ## Common Failures in the Korean Context
 
-- **"고객 vs 사용자 vs 회원 vs 이용자"** — legal, marketing, and development each use the 4 terms differently. A representative case of Ubiquitous Language failure.
+- **"Customer vs user vs member vs patron"** — legal, marketing, and development each use the four terms differently. A representative case of Ubiquitous Language failure.
 - **Blurred boundaries between payment, order, and settlement** — only "order calls payment" is visible, with no bounded context separation. A problem even Toss, Coupang, and Naver Pay experienced early on.
 - **Boundaries created by regulation** — the Electronic Financial Business Act, MyData, and the Credit Information Act each have different constraints (data retention, access logs, consent management). These are bounded context candidates.
 - **"The team lead / part lead read a DDD book"** — introducing only Tactical (Aggregate, Repository) without Strategic discussion → Anemic Model + boilerplate. A common failure pattern in Korean conglomerate transitions.

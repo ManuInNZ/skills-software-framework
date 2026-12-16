@@ -3,7 +3,7 @@ name: code
 version: "0.2.0"
 last_verified: "2026-04-17"
 valid_until: "2026-10-17"
-description: "Software engineering meta-router — auto-selects from 15 frameworks (debugging, architecture, design, resilience, evolution, team topology, security, CI/CD, API design). Real Korean growth scenarios (Toss, Kakao, Coupang, Naver), Korean financial regulatory context (FSC, 전자금융업, PG integration), legacy replacement, and team expansion. Includes anti-pattern warnings, stage-based defaults, and the Inverse Conway Maneuver."
+description: "Software engineering meta-router — auto-selects from 15 frameworks (debugging, architecture, design, resilience, evolution, team topology, security, CI/CD, API design). Real Korean growth scenarios (Toss, Kakao, Coupang, Naver), Korean financial regulatory context (FSC, Electronic Financial Business Act, payment gateway integration), legacy replacement, and team expansion. Includes anti-pattern warnings, stage-based defaults, and the Inverse Conway Maneuver."
 tools: ["Read", "Write", "Edit", "Skill", "Agent"]
 dependencies:
   - scientific-debugging
